@@ -1,4 +1,16 @@
-# Kablam! 💥
+# Kablam!
+
+[Open Kablam!](https://bomberman-mael.fly.dev/)
+
+![kablam preview](docs/images/kablam.png)
+
+Create a room and share the four-letter code with up to three friends. Use the arrow keys to move and Space to drop a bomb.
+
+The Node.js server runs each match at 20 Hz and sends updates over WebSockets. The PixiJS client interpolates between updates. Both use the same deterministic TypeScript simulation.
+
+Run `npm install` and `npm run dev` from the repository root. Open http://localhost:5173 in two tabs to test a match. Run `npm test` to check the simulation and WebSocket integration.
+
+## Documentation en français
 
 Le party game qui explose, gratuit dans ton navigateur. Un Bomberman multijoueur en ligne : 2 à 4 joueurs, un code de partie à partager, trois minutes de match.
 
